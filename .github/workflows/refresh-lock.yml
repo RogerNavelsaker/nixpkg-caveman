@@ -12,6 +12,4 @@ permissions:
 jobs:
   refresh:
     uses: RogerNavelsaker/nixpkgs/.github/workflows/reusable-refresh-lock.yml@main
-    with:
-      build_targets: ".#caveman-image .#caveman-cli"
     secrets: inherit
