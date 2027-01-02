@@ -17,7 +17,7 @@ Single-context repo paired with Mulch and Seeds:
 ```
 /
 ├── .mulch/                            ← structured conventions, tactical decisions, patterns, failures (`mulch`)
-├── .seeds/                            ← git-native issue and epic tracking (`seeds`), with graph analysis via `seeds triage` / `seeds graph`
+├── .seeds/                            ← git-native issue and plan tracking (`seeds`), with graph analysis via `seeds triage` / `seeds graph`
 ├── GLOSSARY.md                        ← pure domain vocabulary (created lazily)
 └── docs/
     ├── adr/                           ← high-ceremony, hard-to-reverse architectural trade-offs (created lazily)
